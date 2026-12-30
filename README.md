@@ -6,7 +6,7 @@
 Building practical web, mobile, and data-driven products with TypeScript, React Native, Next.js, and Python.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-raj--modi--portfolio.vercel.app-0A0A0A?style=flat-square&logo=vercel&logoColor=white)](https://raj-modi-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-modi-1455b2279/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/modiraj267/)
 [![Email](https://img.shields.io/badge/Email-modiraj267%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:modiraj267@gmail.com)
 
 </div>
