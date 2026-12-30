@@ -27,11 +27,11 @@ Building practical web, mobile, and data-driven products with TypeScript, React 
 | Project | Stack | What it does | Links |
 | :--- | :--- | :--- | :--- |
 | **Taxi Booking Platform** | `Expo` `React Native` `Node.js` `Express 5` `MongoDB` `Redis` | Multi-app ride platform with separate Customer & Driver mobile apps, shared backend API, and Admin Panel. | [Repo](https://github.com/modiraj267/Taxi-booking-Application) |
-| **Zamin24 (જમીન24)** | `Expo` `React Native` `TypeScript` `Clerk` `Firestore` | Gujarat land & property portal for agricultural land, plotting schemes, and industrial estates with real-time profile sync. | [Repo](https://github.com/modiraj267/Zzzzamin24) |
 | **AayuUnify** | `Next.js 14` `TypeScript` `Firebase` `Three.js` `Tailwind` | Ayurvedic D2C e-commerce storefront with merchant admin console, order tracking, and Razorpay-ready checkout. | [Repo](https://github.com/modiraj267/aayunify) · [Live](https://aayunify.vercel.app) |
 | **NexusAI Sales Dashboard** | `Python` `Streamlit` `Scikit-learn` `Pandas` | Predictive BI dashboard with automated data cleaning, AI insights, multi-month sales forecasting, and PDF report export. | [Repo](https://github.com/modiraj267/sales-analytics-dashboard) |
 | **VendorBridge ERP** | `React.js` `FastAPI` `PostgreSQL` `RBAC` | Procurement & vendor lifecycle platform covering RFQs, quotation comparison, approvals, POs, and invoicing. | [Repo](https://github.com/modiraj267/VendorBridge) |
 | **LSTM Text Generator** | `Python` `PyTorch` `NLP` | Word-level LSTM generative model trained on the Complete Works of William Shakespeare. | [Repo](https://github.com/modiraj267/lstm-text-generation) |
+| **Developer Portfolio** | `Next.js` `TypeScript` `Tailwind` `Framer Motion` `GSAP` | Personal portfolio showcasing internships, certifications, skills, and selected engineering projects. | [Repo](https://github.com/modiraj267/raj-modi-portfolio) · [Live](https://raj-modi-portfolio.vercel.app) |
 
 ---
 
